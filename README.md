@@ -62,11 +62,11 @@ All screenshots are organized in the `Screenshots` folder.
 
 ### 01 – WHOIS Reconnaissance
 
-![WHOIS Reconnaissance](Screenshots/whois-mediroza.png)
+![WHOIS Reconnaissance](Screenshots/whois-mediroza.PNG)
 
 ### 02 – IP Information
 
-![IP Information](Screenshots/IP-mediroza.png)
+![IP Information](Screenshots/IP-mediroza.PNG)
 
 ### 03 – Network Topology
 
@@ -74,15 +74,15 @@ All screenshots are organized in the `Screenshots` folder.
 
 ### 04 – WAF Detection
 
-![WAF Detection](Screenshots/WAF-mediroza.png)
+![WAF Detection](Screenshots/WAF-mediroza.PNG)
 
 ### 05 – Website Technology Detection
 
-![WhatWeb Scan](Screenshots/whatweb-mediroza.png)
+![WhatWeb Scan](Screenshots/whatweb-mediroza.PNG)
 
 ### 06 – Network Port Scanning
 
-![Network Port Scanning](Screenshots/ports-mediroza.png)
+![Network Port Scanning](Screenshots/ports-mediroza.PNG)
 
 ### 07 – SQL Injection Testing
 
@@ -94,7 +94,7 @@ All screenshots are organized in the `Screenshots` folder.
 
 ### 09 – PDF Hashing
 
-![PDF Hashing](Screenshots/pdf1-hashing.png)
+![PDF Hashing](Screenshots/pdf1-hashing.PNG)
 
 ### 10 – PDF Password Recovery
 
