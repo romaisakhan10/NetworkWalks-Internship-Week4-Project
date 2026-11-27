@@ -62,7 +62,7 @@ All screenshots are organized in the `Screenshots` folder.
 
 ### 01 – WHOIS Reconnaissance
 
-![WHOIS Reconnaissance](Screenshots/whois-mediroza.PNG)
+![WHOIS Reconnaissance](Screenshots/whoIs-mediroza.PNG)
 
 ### 02 – IP Information
 
